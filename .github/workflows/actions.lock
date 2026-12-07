@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/check-project-std.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.346.0'
+        - 'ruby/setup-ruby@v1.348.0'
     '.github/workflows/publish-gem-on-release.yml':
         - 'actions/checkout@v7.0.1'
         - 'cadwallion/publish-rubygems-action@v1.1.0'
@@ -22,8 +22,8 @@ dependencies:
         commit: 'sha1-94a6f4cd5350581749c569b5001eecc864e3ad0b'
         owner_id: 28146
         repo_id: 165938456
-    'ruby/setup-ruby@v1.346.0':
-        ref: 'v1.346.0'
-        commit: 'sha1-13841a643d859a0b8166ebb0211afbf488121be4'
+    'ruby/setup-ruby@v1.348.0':
+        ref: 'v1.348.0'
+        commit: 'sha1-7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
         owner_id: 210414
         repo_id: 231208785
